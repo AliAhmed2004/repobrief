@@ -1,0 +1,15 @@
+{
+  "name": "repobrief",
+  "version": "1.0.0",
+  "commands": ["/brief", "/map", "/why", "/risk"],
+  "description": "Instantly understand any codebase. No API keys. No backend. Just prompts.",
+  "entry": "prompts/brief.md",
+  "prompts": {
+    "base": "prompts/base.md",
+    "brief": "prompts/brief.md",
+    "map": "prompts/map.md",
+    "why": "prompts/why.md",
+    "risk": "prompts/risk.md"
+  },
+  "rules": ["rules/output.md"]
+}

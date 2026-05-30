@@ -1,0 +1,14 @@
+{
+  "name": "repobrief",
+  "version": "1.0.0",
+  "description": "Make any AI coding agent understand any repo in 30 seconds",
+  "bin": {
+    "repobrief": "bin/install.js"
+  },
+  "keywords": ["ai", "agent", "skill", "codebase", "analysis", "cursor", "claude", "copilot"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AliAhmed2004/repobrief"
+  }
+}
